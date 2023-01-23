@@ -1,1 +1,1 @@
-sidebar1
+canvas
